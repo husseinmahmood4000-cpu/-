@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Tajawal', 'Almarai', system-ui, sans-serif;
+  }
+
+  /* Cairo Font class for numbers, currencies, dates, percentages, codes */
+  .font-cairo, .num, .money, .code-font {
+    font-family: 'Cairo', sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Almarai Font class for titles and interface elements */
+  .font-almarai {
+    font-family: 'Almarai', sans-serif;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F1EAD8;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4B292;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A38F6E;
+}
+
+/* Print styles */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .card {
+    box-shadow: none !important;
+    border: 1px solid #ccc !important;
+  }
+}

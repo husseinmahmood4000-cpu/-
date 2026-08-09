@@ -1,0 +1,96 @@
+{
+  "entities": {
+    "pos": {
+      "title": "Purchase Order",
+      "description": "Purchase orders for handmade carpet supply",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "poNumber": { "type": "string" },
+        "supplierId": { "type": "string" },
+        "issueDate": { "type": "string" },
+        "startDate": { "type": "string" },
+        "finalDeliveryDate": { "type": "string" },
+        "currentStage": { "type": "number" },
+        "status": { "type": "string" }
+      },
+      "required": ["id", "poNumber", "supplierId"]
+    },
+    "suppliers": {
+      "title": "Supplier",
+      "description": "Handmade carpet workshops and suppliers",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "code": { "type": "string" },
+        "name": { "type": "string" },
+        "workshop": { "type": "string" },
+        "phone": { "type": "string" },
+        "rating": { "type": "number" }
+      },
+      "required": ["id", "code", "name"]
+    },
+    "quotes": {
+      "title": "Quote",
+      "description": "Supplier price quotes",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "quoteNumber": { "type": "string" },
+        "poId": { "type": "string" },
+        "supplierId": { "type": "string" }
+      },
+      "required": ["id", "quoteNumber"]
+    },
+    "samples": {
+      "title": "Sample Report",
+      "description": "Technical sample approval reports",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "saNumber": { "type": "string" }
+      },
+      "required": ["id", "saNumber"]
+    },
+    "inspections": {
+      "title": "Inspection Report",
+      "description": "Inspection and quality control reports",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "irNumber": { "type": "string" }
+      },
+      "required": ["id", "irNumber"]
+    },
+    "grns": {
+      "title": "Goods Received Note",
+      "description": "Warehouse GRN and piece inventory",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "grnNumber": { "type": "string" }
+      },
+      "required": ["id", "grnNumber"]
+    },
+    "payments": {
+      "title": "Payment",
+      "description": "Financial installment payment records",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "poId": { "type": "string" }
+      },
+      "required": ["id", "poId"]
+    },
+    "settings": {
+      "title": "System Settings",
+      "description": "System configuration settings",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "companyName": { "type": "string" }
+      },
+      "required": ["id"]
+    }
+  }
+}
